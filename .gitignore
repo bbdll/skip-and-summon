@@ -1,0 +1,10 @@
+Packages/
+ServerPackages/
+build/
+sourcemap.json
+*.rbxl
+*.rbxlx
+.DS_Store
+._*
+.orchestra/logs/quarantine/
+.DS_Store
